@@ -1,0 +1,23 @@
+CREATE TABLE `prompts` (
+	`slug` text PRIMARY KEY NOT NULL,
+	`title` text NOT NULL,
+	`author` text NOT NULL,
+	`mode` text NOT NULL,
+	`size` text NOT NULL,
+	`category` text NOT NULL,
+	`tool` text NOT NULL,
+	`model` text NOT NULL,
+	`effort` text,
+	`extra_tools` text NOT NULL,
+	`prompt_text` text NOT NULL,
+	`prompt_bytes` integer NOT NULL,
+	`prompt_sha256` text NOT NULL,
+	`description` text NOT NULL,
+	`has_app` integer NOT NULL,
+	`run_tool` text,
+	`run_model` text,
+	`run_claude_code_version` text,
+	`run_started_at` text,
+	`run_duration_seconds` integer,
+	`run_cost_usd` real
+);

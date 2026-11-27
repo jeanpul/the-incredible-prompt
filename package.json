@@ -1,0 +1,35 @@
+{
+  "name": "the-incredible-prompt",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One file. One prompt. One app.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "site/api",
+    "site/web"
+  ],
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "check": "node scripts/check.mjs",
+    "publish": "node scripts/publish.mjs",
+    "test": "vitest run",
+    "test:e2e": "playwright test -c site/e2e",
+    "typecheck": "tsc -p site/api && tsc -p site/web",
+    "site:import": "node site/api/src/import-cli.ts",
+    "site:dev": "node site/dev.mjs",
+    "site:start": "node site/api/src/server.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.14.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "prompt": "pocket-groovebox",
+  "title": "Pocket Groovebox",
+  "category": "TIP No-Tools 1K",
+  "mode": "no-tools",
+  "tool": "claude-code",
+  "declaredTool": "claude-api",
+  "model": "claude-opus-5-5",
+  "declaredModel": "claude-opus-5-5",
+  "effort": null,
+  "extraTools": [],
+  "promptBytes": 947,
+  "promptSha256": "fdb21cd4593aee3df1e1bf63b1f142ce49ee3996f04f227c9b7f9d5ea58111d3",
+  "startedAt": "2026-11-27T10:33:00.431Z",
+  "finishedAt": "2026-11-27T10:37:02.119Z",
+  "durationSeconds": 242,
+  "modelsUsed": [
+    "claude-opus-5-5"
+  ],
+  "auth": "oauth",
+  "claudeCodeVersion": "2.1.332",
+  "stopReason": "completed",
+  "turns": 1,
+  "costUsd": 0.551742,
+  "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 701,
+    "cache_read_input_tokens": 1630,
+    "output_tokens": 27290,
+    "output_tokens_details": {
+      "thinking_tokens": 11684
+    },
+    "server_tool_use": {
+      "web_search_requests": 0,
+      "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+      "ephemeral_1h_input_tokens": 701,
+      "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [
+      {
+        "input_tokens": 2,
+        "output_tokens": 27290,
+        "cache_read_input_tokens": 1630,
+        "cache_creation_input_tokens": 701,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 701
+        },
+        "type": "message"
+      }
+    ],
+    "speed": "standard",
+    "fallback_credit": null
+  },
+  "app": "app/index.html",
+  "warnings": []
+}

@@ -1,0 +1,22 @@
+{
+  "prompt": "tiny-counter",
+  "title": "Tiny Counter",
+  "category": "TIP No-Tools 1K",
+  "mode": "no-tools",
+  "tool": "claude-api",
+  "declaredTool": "claude-api",
+  "model": "claude-opus-5-5",
+  "declaredModel": "claude-opus-5-5",
+  "effort": null,
+  "extraTools": [],
+  "promptBytes": 119,
+  "promptSha256": "cc3df234011c9e635f721e7b0621b0b2ace1d82e5a63b2bac3a4142d903d7679",
+  "startedAt": "2026-11-27T09:00:00.000Z",
+  "finishedAt": "2026-11-27T09:00:42.000Z",
+  "durationSeconds": 42,
+  "auth": "api",
+  "stopReason": "end_turn",
+  "costUsd": 0.0123,
+  "app": "app/index.html",
+  "warnings": []
+}
